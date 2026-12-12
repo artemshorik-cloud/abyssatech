@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "abyssaltech",
+  "version": "${version}",
+  "name": "Abyssal Technomagic",
+  "description": "Legendary creatures of the deep, rune magic and technomagic on top of Oritech.",
+  "authors": [ "You" ],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [ "com.abyssaltech.AbyssalTech" ],
+    "client": [ "com.abyssaltech.client.AbyssalTechClient" ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": ">=4.6.0"
+  },
+  "suggests": {
+    "oritech": ">=1.2.0"
+  }
+}

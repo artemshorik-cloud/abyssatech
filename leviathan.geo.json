@@ -1,0 +1,191 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.leviathan",
+        "texture_width": 1024,
+        "texture_height": 1024,
+        "visible_bounds_width": 40,
+        "visible_bounds_height": 20,
+        "visible_bounds_offset": [
+          0,
+          4,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [
+            0,
+            40,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -48,
+                0,
+                -112
+              ],
+              "size": [
+                96,
+                80,
+                224
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "body",
+          "pivot": [
+            0,
+            40,
+            -112
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -40,
+                4,
+                -192
+              ],
+              "size": [
+                80,
+                72,
+                80
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tail",
+          "parent": "body",
+          "pivot": [
+            0,
+            40,
+            112
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -28,
+                14,
+                112
+              ],
+              "size": [
+                56,
+                52,
+                176
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tail_tip",
+          "parent": "tail",
+          "pivot": [
+            0,
+            40,
+            288
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -60,
+                20,
+                288
+              ],
+              "size": [
+                120,
+                40,
+                48
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "eye_l",
+          "parent": "head",
+          "pivot": [
+            -28,
+            48,
+            -196
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -36,
+                40,
+                -196
+              ],
+              "size": [
+                16,
+                16,
+                8
+              ],
+              "uv": [
+                900,
+                900
+              ]
+            }
+          ]
+        },
+        {
+          "name": "eye_r",
+          "parent": "head",
+          "pivot": [
+            28,
+            48,
+            -196
+          ],
+          "cubes": [
+            {
+              "origin": [
+                20,
+                40,
+                -196
+              ],
+              "size": [
+                16,
+                16,
+                8
+              ],
+              "uv": [
+                900,
+                940
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
